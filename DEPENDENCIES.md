@@ -1,4 +1,4 @@
-# Sources for the Windows distribution
+# Sources for the Windows distribution 
 
 Wallet source and build scripts are available in the matching [release tag](https://github.com/AltForger/Electrum-PEP/tags). The list below links to sources for the pinned dependencies, including build tools. License texts are in the licenses directory.
 
